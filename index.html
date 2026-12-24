@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VEO PLAYER – IPTV Player App for Android TV, Fire TV &amp; Phone</title>
+<meta name="description" content="Download VEO PLAYER, a fast and beautiful IPTV player for Fire TV, Android TV, Google TV, phones and tablets. Add your own M3U or Xtream playlist. 7-day free trial.">
+<link rel="canonical" href="https://veoplayer.nasiptv.site/">
+<meta name="theme-color" content="#1A0F8C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VEO PLAYER">
+<meta property="og:title" content="VEO PLAYER – IPTV player for TV and phone">
+<meta property="og:description" content="Fast, beautiful and easy to use. Add your own M3U or Xtream playlist. 7-day free trial.">
+<meta property="og:url" content="https://veoplayer.nasiptv.site/">
+<meta property="og:image" content="https://veoplayer.nasiptv.site/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"VEO PLAYER","alternateName":["VEOPLAYER","VEO Player app"],"url":"https://veoplayer.nasiptv.site/"},
+{"@type":"SoftwareApplication","name":"VEO PLAYER","alternateName":"veoplayer","operatingSystem":"Android 7.0 or newer, Android TV, Google TV, Fire TV","applicationCategory":"MultimediaApplication","url":"https://veoplayer.nasiptv.site/","downloadUrl":"https://github.com/saimsami01/veo-updates/releases/latest/download/veo-player.apk","image":"https://veoplayer.nasiptv.site/img/icon.png","screenshot":["https://veoplayer.nasiptv.site/img/live-tv.webp","https://veoplayer.nasiptv.site/img/home.webp"],"description":"IPTV player for Android TV, Fire TV, phones and tablets. Plays the user's own M3U or Xtream Codes playlist. Includes no channels."}
+]}
+</script>
+<style>
+:root { --ink:#1A128C; --deep:#1A0F8C; --text2:#E2E0FA; --text3:#BDBAF0; --rim:rgba(255,255,255,.26); }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:16px; }
+body { margin:0; color:#fff; background:var(--deep); font:400 17px/1.6 "VEO Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; overflow-x:hidden; }
+.sky { position:fixed; inset:0; z-index:-1; background:
+  radial-gradient(42% 52% at 58% 4%,rgba(111,10,190,.95),transparent 70%), radial-gradient(30% 36% at 80% -4%,rgba(203,44,207,.85),transparent 70%),
+  radial-gradient(18% 40% at 102% 8%,rgba(229,80,127,.85),transparent 70%), radial-gradient(22% 26% at 66% 46%,rgba(111,10,190,.5),transparent 70%),
+  linear-gradient(180deg,transparent 45%,#2620AA 100%), linear-gradient(90deg,#3633A4 0%,var(--deep) 42%,#2A1898 100%); }
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+header { display:flex; align-items:center; justify-content:space-between; padding:22px 0; }
+.brand { display:flex; align-items:center; gap:12px; color:#fff; text-decoration:none; font-size:20px; letter-spacing:.24em; font-weight:500; white-space:nowrap; }
+.brand img { width:40px; height:auto; }
+.brand small { font-size:11px; letter-spacing:.26em; color:var(--text2); }
+h1 { font-weight:300; font-size:clamp(38px,5.6vw,64px); line-height:1.08; letter-spacing:-.02em; margin:0 0 18px; text-wrap:balance; }
+h2 { font-weight:300; font-size:clamp(28px,3.6vw,40px); line-height:1.2; margin:0 0 10px; text-wrap:balance; }
+h3 { font-weight:500; font-size:19px; margin:0 0 6px; }
+p { margin:0 0 14px; } .lead { font-size:19px; color:var(--text2); max-width:34em; }
+.hero { display:grid; grid-template-columns:1fr 1.15fr; gap:48px; align-items:center; padding:40px 0 72px; }
+.hero > * { min-width:0; }
+.btns { display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 14px; }
+.btn { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:12px 28px; border-radius:999px; text-decoration:none; font-weight:500; border:1px solid var(--rim); color:#fff; background:rgba(255,255,255,.1); transition:background .2s,transform .15s; }
+.btn:hover { background:rgba(255,255,255,.2); } .btn:active { transform:scale(.98); }
+.btn.main { background:#fff; color:var(--ink); border-color:#fff; box-shadow:0 12px 40px rgba(255,255,255,.2); }
+a:focus-visible,summary:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+.note { color:var(--text3); font-size:14.5px; margin:0; }
+.shot { display:block; width:100%; height:auto; border-radius:18px; border:1px solid var(--rim); box-shadow:0 30px 80px rgba(8,3,60,.55); }
+section { padding:56px 0; }
+.glass { background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.05)); border:1px solid var(--rim); border-radius:24px; box-shadow:inset 0 1px 0 rgba(255,255,255,.35); padding:28px; }
+.feats { display:grid; grid-template-columns:repeat(3,1fr); gap:32px 40px; margin-top:30px; } .feats p,.steps p { color:var(--text2); margin:0; }
+.shots { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:44px; } figure { margin:0; } figcaption { color:var(--text2); font-size:15px; margin-top:12px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:30px; align-items:start; } .two > * { min-width:0; }
+.steps { padding-left:22px; margin:14px 0 0; } .steps li { margin-bottom:10px; color:var(--text2); } .steps b { color:#fff; font-weight:500; }
+.code { font:600 clamp(20px,5vw,30px)/1.3 ui-monospace,Consolas,monospace; background:rgba(12,6,70,.4); border:1px solid var(--rim); border-radius:14px; padding:14px 18px; margin:16px 0; overflow-wrap:anywhere; }
+.code.addr { font-size:clamp(15px,4.2vw,20px); }
+.chan { display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap; padding:36px; } .chan p { color:var(--text2); margin:0; max-width:36em; }
+details { border-bottom:1px solid rgba(255,255,255,.18); padding:6px 0; } summary { cursor:pointer; font-weight:500; padding:12px 0; } details p { color:var(--text2); max-width:44em; }
+footer { padding:36px 0 48px; color:var(--text3); font-size:14.5px; border-top:1px solid rgba(255,255,255,.16); margin-top:32px; }
+@media (max-width:860px) { .hero { grid-template-columns:1fr; padding:20px 0 48px; gap:36px; } .feats { grid-template-columns:1fr 1fr; } .two,.shots { grid-template-columns:1fr; } section { padding:42px 0; } }
+@media (max-width:560px) { .wrap { padding:0 18px; } .feats { grid-template-columns:1fr; gap:22px; } .btn { width:100%; } header .btn { display:none; } .glass { padding:22px; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/"><img src="img/mark.png" width="40" height="36" alt="">VEO <small>PLAYER</small></a>
+    <a class="btn" href="#install">How to install</a>
+  </header>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>VEO PLAYER, the easy IPTV player for your TV</h1>
+        <p class="lead">Live TV, movies and series from your own playlist, on Fire TV, Android TV, Google TV, phones and tablets.</p>
+        <div class="btns">
+          <a class="btn main" href="https://github.com/saimsami01/veo-updates/releases/latest/download/veo-player.apk">Download VEO PLAYER</a>
+          <a class="btn" href="#install">Get it on my TV</a>
+        </div>
+        <p class="note"><span id="ver">Latest version</span> · Android 7.0 or newer · 7-day free trial</p>
+      </div>
+      <img class="shot" src="img/live-tv.webp" width="1280" height="720" alt="VEO PLAYER Live TV screen with categories, a channel list and the programme guide" fetchpriority="high">
+    </div>
+
+    <section>
+      <h2>Made to be simple on a big screen</h2>
+      <div class="feats">
+        <div><h3>Your own playlist</h3><p>Add an M3U link or an Xtream Codes login. Your channels, movies and series load by themselves.</p></div>
+        <div><h3>Works with your remote</h3><p>Every screen is made for a TV remote. Type a channel number to jump straight to it.</p></div>
+        <div><h3>TV guide</h3><p>See what is on now and what is next, when your playlist includes a guide.</p></div>
+        <div><h3>Carry on watching</h3><p>Stop a film and continue from the same place. The next episode starts by itself.</p></div>
+        <div><h3>Favourites and search</h3><p>Keep the channels you love in one place and find anything by name.</p></div>
+        <div><h3>Light on older devices</h3><p>The app is about 4 MB and switches to a lighter mode on slower TV sticks.</p></div>
+      </div>
+      <div class="shots">
+        <figure><img class="shot" src="img/home.webp" width="1280" height="720" loading="lazy" alt="VEO PLAYER Home screen with a featured film and Continue Watching"><figcaption>Home, with new picks every day</figcaption></figure>
+        <figure><img class="shot" src="img/settings.webp" width="1280" height="720" loading="lazy" alt="VEO PLAYER Settings screen with large tiles for playlists, language and subtitles"><figcaption>Settings anyone can use</figcaption></figure>
+      </div>
+      <p class="note" style="margin-top:16px">Screenshots show sample content.</p>
+    </section>
+
+    <section id="install">
+      <h2>How to install VEO PLAYER</h2>
+      <div class="two">
+        <div class="glass">
+          <h3>Fire TV and Android TV</h3>
+          <ol class="steps">
+            <li>Install the free app called <b>Downloader</b> from your TV's app store and open it.</li>
+            <li>If your TV asks, allow Downloader to install apps.</li>
+            <li>Type this in Downloader and press <b>Go</b>:</li>
+          </ol>
+          <!-- TV-CODE: when there is a Downloader code, put <div class="code">1234567</div> here, above the address. -->
+          <div class="code addr">veoplayer.nasiptv.site/app</div>
+          <p class="note">When the download finishes, choose Install, then Open.</p>
+        </div>
+        <div class="glass">
+          <h3>Android phone and tablet</h3>
+          <ol class="steps">
+            <li>Tap <b>Download VEO PLAYER</b> on this page.</li>
+            <li>Open the downloaded file. If your phone asks, allow your browser to install apps.</li>
+            <li>Tap <b>Install</b>, then <b>Open</b>, and add your playlist.</li>
+          </ol>
+          <div class="btns" style="margin-bottom:0"><a class="btn main" href="https://github.com/saimsami01/veo-updates/releases/latest/download/veo-player.apk">Download VEO PLAYER</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="channels" style="padding-top:16px">
+      <div class="glass chan">
+        <div><h2>For channels, visit nasiptv.site</h2><p>VEO PLAYER is the player only and comes without channels. If you need a subscription, NAS Services can help you.</p></div>
+        <a class="btn main" href="https://nasiptv.site">Visit nasiptv.site</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <details><summary>Is VEO PLAYER free?</summary><p>You can use everything free for 7 days. After that, the app shows a device code. Give the code to your provider and they activate your device.</p></details>
+      <details><summary>Does VEO PLAYER include channels?</summary><p>No. VEO PLAYER plays the playlist you add. Only use playlists you have the right to watch.</p></details>
+      <details><summary>Which devices does it work on?</summary><p>Fire TV, Android TV, Google TV, and Android phones and tablets with Android 7.0 or newer. It does not work on iPhone, Samsung TV or LG TV.</p></details>
+      <details><summary>How do I get updates?</summary><p>The app tells you when a new version is ready and installs it when you agree.</p></details>
+    </section>
+  </main>
+  <footer>VEO PLAYER is a media player. It does not provide, host or sell any channels, films or playlists.</footer>
+</div>
+<script>
+// Shows the current version number. The download button works without this.
+fetch("https://raw.githubusercontent.com/saimsami01/veo-updates/main/update.json").then(r => r.json()).then(j => {
+  if (/^[\d.]+$/.test(j.versionName)) document.getElementById("ver").textContent = "Version " + j.versionName;
+}).catch(() => {});
+</script>
+</body>
+</html>
