@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://veoplayer.nasiptv.site/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://veoplayer.nasiptv.site/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://veoplayer.nasiptv.site/fire-tv/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://veoplayer.nasiptv.site/android-tv/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://veoplayer.nasiptv.site/add-playlist/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://veoplayer.nasiptv.site/help/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
